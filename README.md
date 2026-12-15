@@ -90,7 +90,7 @@ https://t.tb.ru/pm_short/Aa8WPHTZ5aQ
    понижают сайт в выдаче.
 
 После публикации замените адрес в `index.html` и `sitemap.xml`
-(`https://dobrotaryadom.ru/` → ваш реальный домен) и отправьте sitemap
+(`https://grabarsava35-design.github.io/dobrotaryadom/` → ваш реальный домен) и отправьте sitemap
 в [Яндекс.Вебмастер](https://webmaster.yandex.ru/) и [Google Search Console](https://search.google.com/search-console).
 
 ## Что сделано для SEO

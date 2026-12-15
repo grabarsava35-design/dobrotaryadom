@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://dobrotaryadom.ru/sitemap.xml
+Sitemap: https://grabarsava35-design.github.io/dobrotaryadom/sitemap.xml
